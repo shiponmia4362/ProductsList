@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Admin Dashboard</h1>
+</header>
+
+<section class="admin-section">
+  <h2>Add Product</h2>
+  <input type="text" id="product-name" placeholder="Product Name">
+  <input type="number" id="product-price" placeholder="Price">
+  <input type="file" id="product-image">
+  <button id="add-product">Add Product</button>
+</section>
+
+<section class="admin-section">
+  <h2>Products List</h2>
+  <div id="admin-product-list"></div>
+</section>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>

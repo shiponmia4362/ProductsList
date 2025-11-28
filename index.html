@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Online Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>My Online Store</h1>
+</header>
+
+<section class="product-area" id="product-list">
+  <!-- Products will load here from Firestore -->
+</section>
+
+<section class="cart-area">
+  <h2>Your Cart</h2>
+  <ul id="cart-items"></ul>
+  <button id="checkout-btn">Checkout</button>
+</section>
+
+<div id="checkout-form" class="hidden">
+  <h2>Checkout</h2>
+  <input type="text" id="customer-name" placeholder="Your Name">
+  <input type="text" id="customer-phone" placeholder="Mobile Number">
+  <textarea id="customer-address" placeholder="Delivery Address"></textarea>
+  <button id="submit-order">Submit Order</button>
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
